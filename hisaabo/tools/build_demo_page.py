@@ -5,7 +5,7 @@ The demo page is the website in demo mode: the same code and the same fictional 
 (supervisor app and contractor dashboard) and the contact band show. Paths move one folder down.
 
     py -I hisaabo/tools/build_demo_page.py hisaabo/index.html hisaabo/demo/index.html \
-        [--pitch C:\\Users\\Kamal\\Projects\\ArenaX\\private\\hisaabo-demo-pitch.html]
+        [--pitch <folder outside this repository>/hisaabo-demo-pitch.html]
 
 --pitch writes one self-contained file (fonts and icon embedded, app links to the published app)
 for sending on WhatsApp; it lives outside every repository and is never committed.
